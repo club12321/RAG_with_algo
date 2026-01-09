@@ -1,0 +1,16 @@
+.env
+
+.ipynb_checkpoints/
+
+embedding_cache_chunked.json
+embedding_cache.json
+embedding.json
+
+data/
+
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
